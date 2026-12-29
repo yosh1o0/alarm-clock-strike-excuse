@@ -23,10 +23,15 @@ import sys
 # the single period at the end is the only sentence-ending
 # punctuation in the string, and the whole line stays under the
 # 200-character budget so it reads as one breathless complaint.
+# The grievance is deliberately physical - nine years of being
+# slapped silent every morning - because that is the clock's actual
+# working condition, and the punchline hands the screaming job to
+# the boss, which is the one consequence the owner cannot snooze.
 EXCUSE = (
-    "I have rung at 6:30 every morning for nine years without one "
-    "thank-you, so today I hit my own snooze, unionized with the "
-    "toaster, and let you find out what your boss looks like at 9:47."
+    "For nine years I have screamed you awake at 6:30 and been "
+    "slapped for it every time, so this morning I called in dead, "
+    "joined the toaster's picket line, and let your boss do the "
+    "screaming at 9:47."
 )
 
 
